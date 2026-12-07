@@ -1,0 +1,34 @@
+{
+  "company_name": "POP-IN",
+  "city": "Otwock pod Warszawą",
+  "audience": "rodzice dzieci i nastolatków, dorośli chcący uczyć się języków obcych oraz uczniowie przygotowujący się do egzaminu ósmoklasisty lub egzaminów Cambridge",
+  "tone": "fachowy, prosty, spokojny i pomocny, bez wywierania presji i obiecywania szybkich efektów",
+  "services": [
+    "kursy angielskiego dla dzieci i młodzieży",
+    "kursy językowe dla dorosłych",
+    "zajęcia indywidualne i w minigrupach",
+    "przygotowanie do egzaminu ósmoklasisty z angielskiego",
+    "przygotowanie do egzaminów Cambridge B2 First, C1 Advanced i C2 Proficiency"
+  ],
+  "customer_questions": [
+    "Ile kosztuje kurs angielskiego dla dziecka w Otwocku i co obejmuje cena?",
+    "W jakim wieku warto zapisać dziecko na pierwsze zajęcia z angielskiego?",
+    "Jak wyglądają zajęcia z angielskiego dla przedszkolaków?",
+    "Jak dobieracie grupę do wieku i poziomu dziecka?",
+    "Ile osób jest w grupie i jak często odbywają się zajęcia?",
+    "Jak mogę sprawdzić, czy moje dziecko robi postępy w nauce angielskiego?",
+    "Czy można dołączyć do grupy w trakcie roku szkolnego?",
+    "Kiedy warto wybrać minigrupę, a kiedy zajęcia indywidualne?",
+    "Czy mogę zacząć naukę angielskiego od podstaw jako osoba dorosła?",
+    "Czy kurs dla dorosłych może skupiać się na mówieniu w pracy lub w podróży?",
+    "Kiedy zacząć przygotowania do egzaminu ósmoklasisty i jak wyglądają takie zajęcia?",
+    "Jak sprawdzić, czy poziom ucznia pozwala rozpocząć przygotowania do egzaminu Cambridge B2 First?"
+  ],
+  "news_queries": [
+    "kursy językowe Otwock zajęcia angielski dzieci młodzież dorośli wydarzenia edukacyjne",
+    "CKE egzamin ósmoklasisty język angielski komunikaty informator arkusze",
+    "Cambridge English B2 First C1 Advanced C2 Proficiency aktualności Polska"
+  ],
+  "cta": "Napisz do POP-IN w Otwocku. Powiedz nam, kto chce się uczyć i jaki ma cel, a pomożemy dobrać odpowiedni kurs.",
+  "groq_model": "openai/gpt-oss-120b"
+}
